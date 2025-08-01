@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Midnight Meditation Theme - Light Mode (optional) */
+    --background: 247 250 252; /* #F7FAFC */
+    --foreground: 45 55 72; /* #2D3748 */
+    --primary: 74 85 104; /* #4A5568 */
+    --primary-foreground: 247 250 252; /* #F7FAFC */
+    --secondary: 56 178 172; /* #38B2AC */
+    --secondary-foreground: 26 32 44; /* #1A202C */
+    --accent: 128 90 213; /* #805AD5 */
+    --accent-foreground: 247 250 252; /* #F7FAFC */
+    --card: 237 242 247; /* #EDF2F7 */
+    --card-foreground: 45 55 72; /* #2D3748 */
+    --muted: 203 213 224; /* #CBD5E0 */
+    --muted-foreground: 74 85 104; /* #4A5568 */
+    --border: 203 213 224; /* #CBD5E0 */
+    --input: 203 213 224; /* #CBD5E0 */
+    --ring: 99 179 237; /* #63B3ED */
+    --destructive: 252 129 129; /* #FC8181 */
+    --destructive-foreground: 26 32 44; /* #1A202C */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Midnight Meditation Theme - Dark Mode (Default) */
+    --background: 26 32 44; /* #1A202C */
+    --foreground: 247 250 252; /* #F7FAFC */
+    --primary: 74 85 104; /* #4A5568 */
+    --primary-foreground: 247 250 252; /* #F7FAFC */
+    --secondary: 99 179 237; /* #63B3ED */
+    --secondary-foreground: 26 32 44; /* #1A202C */
+    --accent: 159 122 234; /* #9F7AEA */
+    --accent-foreground: 247 250 252; /* #F7FAFC */
+    --card: 45 55 72; /* #2D3748 */
+    --card-foreground: 247 250 252; /* #F7FAFC */
+    --muted: 45 55 72; /* #2D3748 */
+    --muted-foreground: 203 213 224; /* #CBD5E0 */
+    --border: 74 85 104; /* #4A5568 */
+    --input: 74 85 104; /* #4A5568 */
+    --ring: 99 179 237; /* #63B3ED */
+    --destructive: 252 129 129; /* #FC8181 */
+    --destructive-foreground: 26 32 44; /* #1A202C */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings:
+      'rlig' 1,
+      'calt' 1;
+  }
+}
+
+/* Custom utilities for mobile optimization */
+@layer utilities {
+  /* Prevent iOS bounce scroll */
+  .no-bounce {
+    overscroll-behavior-y: none;
+  }
+
+  /* Hide scrollbar but keep functionality */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Custom tap highlight color */
+  .tap-highlight-transparent {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* PWA specific styles */
+@media (display-mode: standalone) {
+  /* Styles for when app is installed as PWA */
+  body {
+    padding-top: env(safe-area-inset-top);
+  }
+}

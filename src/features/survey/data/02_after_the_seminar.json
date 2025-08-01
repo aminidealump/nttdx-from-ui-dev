@@ -1,0 +1,65 @@
+{
+  "id": "after_seminar",
+  "title": "セミナー後アンケート",
+  "description": "このアンケートは、マインドフルネス瞑想セミナー参加後のみなさまのご感想や今後の実践意向についておたずねするものです。ご回答いただいた内容は、プログラムの改善と効果検証の貴重な資料として活用させていただきます。率直なご意見をお聞かせください。",
+  "sections": [
+    {
+      "id": "program_evaluation",
+      "title": "プログラム評価について",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single-choice",
+          "question": "プログラム全体を通じて、満足度はいかがでしたか？",
+          "required": true,
+          "options": [
+            { "value": "very_satisfied", "label": "非常に満足" },
+            { "value": "satisfied", "label": "やや満足" },
+            { "value": "dissatisfied", "label": "やや不満" },
+            { "value": "very_dissatisfied", "label": "非常に不満" }
+          ]
+        },
+        {
+          "id": "q2",
+          "type": "single-choice",
+          "question": "今後もマインドフルネスを継続したいと思いますか？",
+          "required": true,
+          "options": [
+            { "value": "yes", "label": "はい" },
+            { "value": "no", "label": "いいえ" }
+          ]
+        },
+        {
+          "id": "q3",
+          "type": "text",
+          "question": "プログラムを通じて、日常生活にどのような変化がありましたか？（自由記述）",
+          "required": true,
+          "hint": "ストレスへの対処、睡眠の質、集中力、人間関係など、どのような小さな変化でも構いません",
+          "validation": {
+            "minLength": 10,
+            "maxLength": 1000,
+            "messages": {
+              "minLength": "10文字以上で入力してください",
+              "maxLength": "1000文字以内で入力してください"
+            }
+          }
+        },
+        {
+          "id": "q4",
+          "type": "text",
+          "question": "継続したい理由、または継続が難しい理由を教えてください（自由記述）",
+          "required": true,
+          "hint": "時間的制約、環境、効果の実感など、率直なご意見をお聞かせください",
+          "validation": {
+            "minLength": 10,
+            "maxLength": 1000,
+            "messages": {
+              "minLength": "10文字以上で入力してください",
+              "maxLength": "1000文字以内で入力してください"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

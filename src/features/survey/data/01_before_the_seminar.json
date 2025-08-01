@@ -1,0 +1,52 @@
+{
+  "id": "before_seminar",
+  "title": "セミナー前アンケート",
+  "description": "このアンケートは、マインドフルネス瞑想セミナー参加前のみなさまの瞑想実践状況についておたずねするものです。ご回答いただいた内容は、セミナー内容の最適化と効果測定の基礎データとして活用させていただきます。特定の正解はありませんので、直近の状況を正直にお答えください。",
+  "sections": [
+    {
+      "id": "meditation_practice",
+      "title": "瞑想実践状況について",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single-choice",
+          "question": "過去1週間で瞑想を行った回数",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "0回（全く行わなかった）" },
+            { "value": "1", "label": "1回" },
+            { "value": "2", "label": "2回" },
+            { "value": "3", "label": "3回" },
+            { "value": "4", "label": "4回" },
+            { "value": "5", "label": "5回" },
+            { "value": "6", "label": "6回" },
+            { "value": "7+", "label": "7回以上" }
+          ]
+        },
+        {
+          "id": "q2",
+          "type": "multiple-choice",
+          "question": "瞑想を行った時間帯（複数選択可）",
+          "required": false,
+          "hint": "過去1週間で実際に瞑想を行った時間帯をすべて選んでください。瞑想を行わなかった方は選択不要です",
+          "options": [
+            { "value": "morning", "label": "朝（起床後〜午前中）" },
+            { "value": "noon", "label": "昼（昼休み〜午後早い時間）" },
+            { "value": "evening", "label": "夕方（午後遅い時間〜夕食前）" },
+            { "value": "night", "label": "夜（夕食後〜就寝前）" }
+          ],
+          "validation": {
+            "conditionalRequired": {
+              "condition": {
+                "field": "q1",
+                "operator": "notEquals",
+                "value": "0"
+              },
+              "message": "瞑想を1回以上行った場合は、時間帯を選択してください"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

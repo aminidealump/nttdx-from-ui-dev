@@ -1,0 +1,485 @@
+{
+  "id": "life_and_sleep_survey_2",
+  "title": "生活と睡眠に関するアンケート（フォローアップ）",
+  "description": "このアンケートは、みなさまの日常生活や睡眠の状態についておたずねするものです。ご回答いただいた内容は、心身の健康に関する理解を深め、今後の支援やサービスの参考にさせていただきます。特定の正解はありませんので、最近のご自身の状況に近いものを選んでご記入ください。",
+  "sections": [
+    {
+      "id": "sleep",
+      "title": "睡眠について",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single-choice",
+          "question": "ここ一か月間のあなたの平均睡眠時間はどのくらいでしたか？",
+          "required": true,
+          "options": [
+            { "value": "less_5", "label": "5 時間未満" },
+            { "value": "5_to_6", "label": "5 時間以上 6 時間未満" },
+            { "value": "6_to_7", "label": "6 時間以上 7 時間未満" },
+            { "value": "7_to_8", "label": "7 時間以上 8 時間未満" },
+            { "value": "8_to_9", "label": "8 時間以上 9 時間未満" },
+            { "value": "more_9", "label": "9 時間以上" }
+          ]
+        },
+        {
+          "id": "q2",
+          "type": "multiple-choice",
+          "question": "睡眠の質についておたずねします。あなたはこの 1 ヶ月間に、次のようなことが週に 3 回以上ありましたか？当てはまる番号をすべて選んでください。",
+          "required": true,
+          "hint": "複数選択可です。週 3 回以上あったかどうかを基準にしてください",
+          "options": [
+            {
+              "value": "difficulty_falling_asleep",
+              "label": "寝つきに、いつもより時間がかかった"
+            },
+            {
+              "value": "waking_during_night",
+              "label": "夜間、睡眠途中に目が覚めて困った"
+            },
+            {
+              "value": "early_awakening",
+              "label": "起きようとする時間よりも早く目が覚め、それ以上眠れなかった"
+            },
+            {
+              "value": "insufficient_sleep",
+              "label": "睡眠時間が足りなかった"
+            },
+            {
+              "value": "unsatisfied_quality",
+              "label": "睡眠全体の質に満足できなかった"
+            },
+            { "value": "daytime_sleepiness", "label": "日中、眠気を感じた" },
+            { "value": "none", "label": "上記のようなことはなかった" }
+          ],
+          "validation": {
+            "exclusiveOption": "none",
+            "messages": {
+              "exclusiveOption": "「上記のようなことはなかった」を選択した場合、他の選択肢は選択できません"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "single-choice",
+          "question": "あなたは睡眠で休養が十分とれていますか？",
+          "required": true,
+          "options": [
+            { "value": "yes", "label": "はい" },
+            { "value": "no", "label": "いいえ" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stress_pss10",
+      "title": "ストレス評価（PSS-10）",
+      "description": "以下の項目について、最近 1 か月間のあなたの様子について教えてください",
+      "questions": [
+        {
+          "id": "q4",
+          "type": "single-choice",
+          "question": "予想もしなかった目にあってうろたえた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": false }
+        },
+        {
+          "id": "q5",
+          "type": "single-choice",
+          "question": "大事なことを自分の思うようにできないと感じた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": false }
+        },
+        {
+          "id": "q6",
+          "type": "single-choice",
+          "question": "神経質になり、\"ストレス\"を感じた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": false }
+        },
+        {
+          "id": "q7",
+          "type": "single-choice",
+          "question": "自分の個人的な問題を自分でかたづける能力に自信をもった",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": true }
+        },
+        {
+          "id": "q8",
+          "type": "single-choice",
+          "question": "いろいろなことが自分の思い通りにはこんでいると感じた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": true }
+        },
+        {
+          "id": "q9",
+          "type": "single-choice",
+          "question": "自分がしなければならないことすべてに応じきれていないと感じた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": false }
+        },
+        {
+          "id": "q10",
+          "type": "single-choice",
+          "question": "いらだたしいことを自分の思うようにすることができた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": true }
+        },
+        {
+          "id": "q11",
+          "type": "single-choice",
+          "question": "自分がものごとを思うようにコントロールできていると感じた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": true }
+        },
+        {
+          "id": "q12",
+          "type": "single-choice",
+          "question": "自分の思い通りにならない出来事に怒りをおぼえた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": false }
+        },
+        {
+          "id": "q13",
+          "type": "single-choice",
+          "question": "難しい問題が山積みになっていて，解決できないと感じた",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "まったくなかった" },
+            { "value": "1", "label": "ほとんどなかった" },
+            { "value": "2", "label": "時々あった" },
+            { "value": "3", "label": "かなりあった" },
+            { "value": "4", "label": "いつもあった" }
+          ],
+          "scoring": { "type": "pss10", "reverse": false }
+        }
+      ]
+    },
+    {
+      "id": "wellbeing_who5",
+      "title": "ウェルビーイング評価（WHO-5）",
+      "description": "以下の項目について、最近 2 週間のあなたの気分について教えてください",
+      "questions": [
+        {
+          "id": "q14",
+          "type": "single-choice",
+          "question": "明るく、楽しい気分で過ごした。",
+          "required": true,
+          "options": [
+            { "value": "5", "label": "いつもそうだった" },
+            { "value": "4", "label": "そういう時が多かった" },
+            { "value": "2", "label": "そういう時は少なかった" },
+            { "value": "0", "label": "全くなかった" }
+          ],
+          "scoring": { "type": "who5" }
+        },
+        {
+          "id": "q15",
+          "type": "single-choice",
+          "question": "落ち着いた、リラックスした気分で過ごした。",
+          "required": true,
+          "options": [
+            { "value": "5", "label": "いつもそうだった" },
+            { "value": "4", "label": "そういう時が多かった" },
+            { "value": "2", "label": "そういう時は少なかった" },
+            { "value": "0", "label": "全くなかった" }
+          ],
+          "scoring": { "type": "who5" }
+        },
+        {
+          "id": "q16",
+          "type": "single-choice",
+          "question": "意欲的で、活動的に過ごした。",
+          "required": true,
+          "options": [
+            { "value": "5", "label": "いつもそうだった" },
+            { "value": "4", "label": "そういう時が多かった" },
+            { "value": "2", "label": "そういう時は少なかった" },
+            { "value": "0", "label": "全くなかった" }
+          ],
+          "scoring": { "type": "who5" }
+        },
+        {
+          "id": "q17",
+          "type": "single-choice",
+          "question": "ぐっすりと休め、気持ちよく目覚めた。",
+          "required": true,
+          "options": [
+            { "value": "5", "label": "いつもそうだった" },
+            { "value": "4", "label": "そういう時が多かった" },
+            { "value": "2", "label": "そういう時は少なかった" },
+            { "value": "0", "label": "全くなかった" }
+          ],
+          "scoring": { "type": "who5" }
+        },
+        {
+          "id": "q18",
+          "type": "single-choice",
+          "question": "日常生活の中に、興味のあることがたくさんあった。",
+          "required": true,
+          "options": [
+            { "value": "5", "label": "いつもそうだった" },
+            { "value": "4", "label": "そういう時が多かった" },
+            { "value": "2", "label": "そういう時は少なかった" },
+            { "value": "0", "label": "全くなかった" }
+          ],
+          "scoring": { "type": "who5" }
+        }
+      ]
+    },
+    {
+      "id": "anxiety_gad7",
+      "title": "不安評価（GAD-7）",
+      "description": "以下の項目について、過去 2 週間の状態に最も近いものを選んでください。",
+      "questions": [
+        {
+          "id": "q19",
+          "type": "single-choice",
+          "question": "緊張感、不安感または神経過敏を感じる",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全くない" },
+            { "value": "1", "label": "数日" },
+            { "value": "2", "label": "半分以上" },
+            { "value": "3", "label": "ほとんど毎日" }
+          ],
+          "scoring": { "type": "gad7" }
+        },
+        {
+          "id": "q20",
+          "type": "single-choice",
+          "question": "心配することを止められない、または心配をコントロールできない",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全くない" },
+            { "value": "1", "label": "数日" },
+            { "value": "2", "label": "半分以上" },
+            { "value": "3", "label": "ほとんど毎日" }
+          ],
+          "scoring": { "type": "gad7" }
+        },
+        {
+          "id": "q21",
+          "type": "single-choice",
+          "question": "いろいろなことを心配しすぎる",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全くない" },
+            { "value": "1", "label": "数日" },
+            { "value": "2", "label": "半分以上" },
+            { "value": "3", "label": "ほとんど毎日" }
+          ],
+          "scoring": { "type": "gad7" }
+        },
+        {
+          "id": "q22",
+          "type": "single-choice",
+          "question": "くつろぐことが難しい",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全くない" },
+            { "value": "1", "label": "数日" },
+            { "value": "2", "label": "半分以上" },
+            { "value": "3", "label": "ほとんど毎日" }
+          ],
+          "scoring": { "type": "gad7" }
+        },
+        {
+          "id": "q23",
+          "type": "single-choice",
+          "question": "じっとしていることができないほど落ち着かない",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全くない" },
+            { "value": "1", "label": "数日" },
+            { "value": "2", "label": "半分以上" },
+            { "value": "3", "label": "ほとんど毎日" }
+          ],
+          "scoring": { "type": "gad7" }
+        },
+        {
+          "id": "q24",
+          "type": "single-choice",
+          "question": "いらいらしがちであり、怒りっぽい",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全くない" },
+            { "value": "1", "label": "数日" },
+            { "value": "2", "label": "半分以上" },
+            { "value": "3", "label": "ほとんど毎日" }
+          ],
+          "scoring": { "type": "gad7" }
+        },
+        {
+          "id": "q25",
+          "type": "single-choice",
+          "question": "何か恐ろしいことがおこるのではないかと恐れを感じる",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全くない" },
+            { "value": "1", "label": "数日" },
+            { "value": "2", "label": "半分以上" },
+            { "value": "3", "label": "ほとんど毎日" }
+          ],
+          "scoring": { "type": "gad7" }
+        },
+        {
+          "id": "q26",
+          "type": "single-choice",
+          "question": "上記のような問題によって、仕事・家事・人間関係などにどのくらい困難を感じていますか？",
+          "required": true,
+          "options": [
+            { "value": "0", "label": "全く困難でない" },
+            { "value": "1", "label": "やや困難" },
+            { "value": "2", "label": "困難" },
+            { "value": "3", "label": "極端に困難" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mindfulness_maas",
+      "title": "マインドフルネス評価（MAAS）",
+      "description": "以下の項目について、あなたの日常の感覚に最も近いものを選んでください。",
+      "questions": [
+        {
+          "id": "q27",
+          "type": "single-choice",
+          "question": "自分のしていることをあまり意識しないまま、自動的に動いている気がする",
+          "required": true,
+          "options": [
+            { "value": "1", "label": "ほとんど常にある" },
+            { "value": "2", "label": "とても頻繁にある" },
+            { "value": "3", "label": "やや頻繁にある" },
+            { "value": "4", "label": "あまりない" },
+            { "value": "5", "label": "めったにない" },
+            { "value": "6", "label": "ほとんど全くない" }
+          ],
+          "scoring": { "type": "maas" }
+        },
+        {
+          "id": "q28",
+          "type": "single-choice",
+          "question": "作業をする際、十分に気を配らずにさっさと終わらせる",
+          "required": true,
+          "options": [
+            { "value": "1", "label": "ほとんど常にある" },
+            { "value": "2", "label": "とても頻繁にある" },
+            { "value": "3", "label": "やや頻繁にある" },
+            { "value": "4", "label": "あまりない" },
+            { "value": "5", "label": "めったにない" },
+            { "value": "6", "label": "ほとんど全くない" }
+          ],
+          "scoring": { "type": "maas" }
+        },
+        {
+          "id": "q29",
+          "type": "single-choice",
+          "question": "達成したい目標のことばかり考えてしまい、そのために今していることがおろそかになる",
+          "required": true,
+          "options": [
+            { "value": "1", "label": "ほとんど常にある" },
+            { "value": "2", "label": "とても頻繁にある" },
+            { "value": "3", "label": "やや頻繁にある" },
+            { "value": "4", "label": "あまりない" },
+            { "value": "5", "label": "めったにない" },
+            { "value": "6", "label": "ほとんど全くない" }
+          ],
+          "scoring": { "type": "maas" }
+        },
+        {
+          "id": "q30",
+          "type": "single-choice",
+          "question": "自分のしていることを意識しないまま、機械的に仕事や課題を行う",
+          "required": true,
+          "options": [
+            { "value": "1", "label": "ほとんど常にある" },
+            { "value": "2", "label": "とても頻繁にある" },
+            { "value": "3", "label": "やや頻繁にある" },
+            { "value": "4", "label": "あまりない" },
+            { "value": "5", "label": "めったにない" },
+            { "value": "6", "label": "ほとんど全くない" }
+          ],
+          "scoring": { "type": "maas" }
+        },
+        {
+          "id": "q31",
+          "type": "single-choice",
+          "question": "気づいたら注意を払わずに何かをしている",
+          "required": true,
+          "options": [
+            { "value": "1", "label": "ほとんど常にある" },
+            { "value": "2", "label": "とても頻繁にある" },
+            { "value": "3", "label": "やや頻繁にある" },
+            { "value": "4", "label": "あまりない" },
+            { "value": "5", "label": "めったにない" },
+            { "value": "6", "label": "ほとんど全くない" }
+          ],
+          "scoring": { "type": "maas" }
+        }
+      ]
+    }
+  ]
+}
